@@ -9,9 +9,9 @@
 
 ## 🚀 About Me
 
-💻 Frontend Developer with focus on **React & Next.js**  
+💻 Fullstack Developer with focus on **React & Next.js**  
 ⚡ I create **SaaS, dashboards, CRM systems and MVP products**  
-🧠 I think in terms of **product, not just code**  
+🧠 I think in terms of **product, not just code** 
 🎯 Goal: build things that people actually use  
 
 ---
